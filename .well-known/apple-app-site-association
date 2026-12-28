@@ -6,6 +6,10 @@
           "9VLV6TPZ2G.com.abucci.slideory"
         ],
         "components": [
+                  {
+            "/": "/share/profile/*",
+            "comment": "Share a profile"
+          },
           {
             "/": "/share/post/*",
             "comment": "Share a post"
